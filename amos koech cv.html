@@ -1,0 +1,235 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My CV</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eef2f5;
+            color: #333;
+        }
+
+        .cv {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar {
+            background: #1e293b;
+            color: white;
+            padding: 40px 30px;
+        }
+
+        .sidebar img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto 25px;
+            border: 4px solid white;
+        }
+
+        .sidebar h2 {
+            border-bottom: 2px solid #38bdf8;
+            padding-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .sidebar p,
+        .sidebar li {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .sidebar ul {
+            padding-left: 18px;
+        }
+
+        .content {
+            padding: 40px 50px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 42px;
+            color: #1e293b;
+        }
+
+        .title {
+            color: #0284c7;
+            font-size: 20px;
+]            margin: 8px 0 30px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        section h2 {
+            color: #1e293b;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+        }
+
+        .item {
+            margin: 18px 0;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+        }
+
+        .date {
+            color: #64748b;
+        }
+
+        @media (max-width: 700px) {
+            .cv {
+                grid-template-columns: 1fr;
+                margin: 0;
+            }
+
+            .content {
+                padding: 30px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .cv {
+                width: 100%;
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="cv">
+        <aside class="sidebar">
+            <img src="C:/Users/Hp/Pictures/passport.jpeg" alt="Amos Koech.">
+
+            <h2>Contact</h2>
+            <p>
+                koech2830@gmail.com<br>
+                +254701494017<br>
+                Nakuru, Kenya
+            </p>
+
+            <h2>Skills</h2>
+            <ul>
+                <li>surveying and mapping</li>
+                <li>Spatial analysis & Remote sensing</li>
+                <li>Communication</li>
+                <li>Teamwork</li>
+                <li>Problem-solving</li>
+                <li>spatial database management</li>
+                <li>GIS workflow automation</li>
+                <li>HTML & CSS</li>
+            </ul>
+
+            <h2>Languages</h2>
+            <ul>
+                <li>English — Fluent</li>
+                <li>Kiswahili — Fluent</li>
+            </ul>
+        </aside>
+
+        <div class="content">
+            <h1>Amos Koech</h1>
+            <p class="title">GIS Analyst</p>
+
+            <section>
+                <h2>Profile</h2>
+                <p>
+                   <p style="font-family: 'Times New Roman', Times, serif;"></p>
+                    Detail-oriented Geospatial Information Science graduate with a strong foundation in spatial data analysis, urban planning support, and GIS workflow automation. Proven track record in public sector environments, including the State Department of Housing and County Government. 
+                </p>
+            </section>
+
+            <section>
+                <h2>Experience</h2>
+
+                <div class="item">
+                    <div class="item-header">
+                        <span>GIS Analyst Intern</span>
+                        <span class="date">2026 January–Present</span>
+                    </div>
+                    <p style="font-family: 'Times New Roman', Times, serif;"></p>
+                    <p>State depertment of housing and urban development — Bahati AHP,Nakuru</p>
+                    <p>
+                        •	Assisting in the spatial mapping of housing projects to support urban development initiatives. 
+<br>•	Utilizing GIS tools to manage land parcels and verify site boundaries for government housing schemes. 
+<br>•	Collaborating with multi-disciplinary teams to integrate spatial data into housing policy frameworks. 
+<br>•	Assisting the surveyor on site on setting out civil works and levelling slabs and M.E.P levels. 
+
+                    </p>
+                </div>
+
+                <div class="item">
+                    <div class="item-header">
+                        <span>GIS Analyst attachee</span>
+                        <span class="date">May,2022– August,2022</span>
+                    </div>
+                    <p>County Government — Bomet County</p>
+                    <p>
+                    <p>
+                      Department of Lands & Urban Planning<br>  
+• Supported the digitization of registry maps and land records for the department. <br> 
+• Assisted in field surveys and the verification of land boundaries for urban planning 
+compliance.<br>
+• Contributed to the development of spatial plans to guide sustainable land use within 
+Bomet County.<br> 
+• Maintained spatial databases to ensure data integrity and accessibility for department 
+heads.  
+
+
+                </div>
+            </section>
+
+            <section>
+                <h2>Education</h2>
+
+                <div class="item">
+                    <div class="item-header">
+                        <span>Master of Arts Urban And Regional Planning</span>
+                        <span class="date">2027–2029</span>
+                    </div>
+                    <p>Kenyatta University(Planned)</p>
+                </div>
+                <div class="item">
+                    <div class="item-header">
+                        <span>Bsc Geospatial Information Science WITH IT</span>
+                        <span class="date">2019–2023</span>
+                    </div>
+                    <p>Maseno University</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Projects</h2>
+                <p><strong>Gis in Public Health</strong><br>
+                    <p style="font-family: 'Times New Roman', Times, serif;"></p>
+                    Mapping of all health facilities in kuresoi south sub-county and analysing the spatial distribution of health services and the gaps in service provision.</p>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
+```
